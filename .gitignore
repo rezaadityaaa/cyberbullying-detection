@@ -1,0 +1,65 @@
+# Model files (exclude trained models)
+*.h5
+*.hdf5
+*.pb
+*.pkl
+*.pickle
+
+# Tokenizer (exclude saved tokenizers)
+cyberbullying_tokenizer/
+cyberbullying_tokenizer_no_attention/
+cyberbullying_tokenizer_no_reduce_lr/
+cyberbullying_tokenizer_small_dataset/
+indobert_bilstm_tokenizer/
+
+# Training results
+model_comparison_results*.txt
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Document outputs (optional - uncomment if you want to exclude)
+# doc/
+
+# Large dataset files (optional - keep if dataset is public)
+# dataset/
